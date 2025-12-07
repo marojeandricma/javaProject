@@ -1,0 +1,325 @@
+2025-11-05 10:28:45,269 INFO [main] app.Main [Main.java:20] pokrenut program
+2025-11-05 17:30:16,033 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-05 17:31:10,789 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-05 17:31:21,515 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:31:21,515 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:31:57,867 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-05 17:32:04,483 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:04,484 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:07,851 WARN [main] u.InputUtils [InputUtils.java:34] Korisnik nije unio broj: For input string: "sa"
+2025-11-05 17:32:07,851 ERROR [main] u.InputUtils [InputUtils.java:60] Neispravan unos broja: Niste unijeli broj! 
+2025-11-05 17:32:07,852 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:07,852 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:11,609 WARN [main] u.InputUtils [InputUtils.java:34] Korisnik nije unio broj: For input string: "dsadasf"
+2025-11-05 17:32:11,610 ERROR [main] u.InputUtils [InputUtils.java:60] Neispravan unos broja: Niste unijeli broj! 
+2025-11-05 17:32:11,610 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:11,610 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:16,273 INFO [main] u.InputUtils [InputUtils.java:31] Korisnik je unio broj: 0
+2025-11-05 17:32:16,274 DEBUG [main] u.InputUtils [InputUtils.java:55] Pozivanje metode brojUnutarRaspona.
+2025-11-05 17:32:16,277 WARN [main] u.InputUtils [InputUtils.java:68] Uneseni broj je negativan ili 0: Broj mora biti pozitivne vrijednosti!
+2025-11-05 17:32:16,277 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:16,277 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:21,484 INFO [main] u.InputUtils [InputUtils.java:31] Korisnik je unio broj: -3
+2025-11-05 17:32:21,484 DEBUG [main] u.InputUtils [InputUtils.java:55] Pozivanje metode brojUnutarRaspona.
+2025-11-05 17:32:21,484 WARN [main] u.InputUtils [InputUtils.java:68] Uneseni broj je negativan ili 0: Broj mora biti pozitivne vrijednosti!
+2025-11-05 17:32:21,484 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:21,484 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:25,379 INFO [main] u.InputUtils [InputUtils.java:31] Korisnik je unio broj: 7
+2025-11-05 17:32:25,379 DEBUG [main] u.InputUtils [InputUtils.java:55] Pozivanje metode brojUnutarRaspona.
+2025-11-05 17:32:25,380 WARN [main] u.InputUtils [InputUtils.java:65] Uneseni broj je prevelik: Broj je preveliki!
+2025-11-05 17:32:25,380 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:32:25,380 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:32:29,474 INFO [main] u.InputUtils [InputUtils.java:31] Korisnik je unio broj: 3
+2025-11-05 17:32:29,475 DEBUG [main] u.InputUtils [InputUtils.java:55] Pozivanje metode brojUnutarRaspona.
+2025-11-05 17:36:21,228 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-05 17:36:45,470 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-05 17:36:57,431 DEBUG [main] u.InputUtils [InputUtils.java:53] Pozivanje metode unesiBroj.
+2025-11-05 17:36:57,431 DEBUG [main] u.InputUtils [InputUtils.java:29] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 17:37:01,615 INFO [main] u.InputUtils [InputUtils.java:31] Korisnik je unio broj: 2
+2025-11-05 17:37:01,616 DEBUG [main] u.InputUtils [InputUtils.java:55] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:07:24,959 INFO [main] app.Main [Main.java:23] pokrenut program
+2025-11-05 18:07:56,508 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:07:56,508 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:08:00,439 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 4
+2025-11-05 18:08:00,439 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:08:00,442 WARN [main] u.InputUtils [InputUtils.java:66] Uneseni broj je prevelik: Broj je preveliki!
+2025-11-05 18:08:00,443 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:08:00,443 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:08:02,654 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 5
+2025-11-05 18:08:02,654 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:08:02,655 WARN [main] u.InputUtils [InputUtils.java:66] Uneseni broj je prevelik: Broj je preveliki!
+2025-11-05 18:08:02,655 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:08:02,655 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:08:05,456 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:08:05,457 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:08:05,457 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:05,467 ERROR [main] u.InputUtils [InputUtils.java:110] Neispravan unos plaće: null
+2025-11-05 18:08:05,468 ERROR [main] u.InputUtils [InputUtils.java:123] Neispravan unos plaće: Niste unijeli brojčanu vrijednost za plaću!
+2025-11-05 18:08:05,468 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:14,082 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 12345
+2025-11-05 18:08:22,008 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:08:22,008 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:08:26,552 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 3
+2025-11-05 18:08:26,552 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:08:26,552 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:26,553 ERROR [main] u.InputUtils [InputUtils.java:110] Neispravan unos plaće: null
+2025-11-05 18:08:26,553 ERROR [main] u.InputUtils [InputUtils.java:123] Neispravan unos plaće: Niste unijeli brojčanu vrijednost za plaću!
+2025-11-05 18:08:26,553 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:33,717 ERROR [main] u.InputUtils [InputUtils.java:110] Neispravan unos plaće: Character m is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+2025-11-05 18:08:33,718 ERROR [main] u.InputUtils [InputUtils.java:123] Neispravan unos plaće: Niste unijeli brojčanu vrijednost za plaću!
+2025-11-05 18:08:33,718 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:38,659 WARN [main] u.InputUtils [InputUtils.java:128] Unesena plaća je negativna ili nula: Plaća mora biti pozitivna vrijednost!
+2025-11-05 18:08:38,660 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:08:42,522 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 2.3
+2025-11-05 18:16:57,956 INFO [main] app.Main [Main.java:23] pokrenut program
+2025-11-05 18:17:27,677 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:17:27,677 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:17:31,219 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:17:31,219 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:17:31,219 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:17:34,743 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 123
+2025-11-05 18:17:37,831 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:17:37,832 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:17:43,611 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 0
+2025-11-05 18:17:43,611 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:17:43,614 WARN [main] u.InputUtils [InputUtils.java:69] Uneseni broj je negativan ili 0: Broj mora biti pozitivne vrijednosti!
+2025-11-05 18:17:43,614 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:17:43,614 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:17:47,080 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 4
+2025-11-05 18:17:47,080 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:17:47,081 WARN [main] u.InputUtils [InputUtils.java:66] Uneseni broj je prevelik: Broj je preveliki!
+2025-11-05 18:17:47,081 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:17:47,081 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:17:49,044 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 3
+2025-11-05 18:17:49,044 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:17:49,045 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:17:55,193 WARN [main] u.InputUtils [InputUtils.java:128] Unesena plaća je negativna ili nula: Plaća mora biti pozitivna vrijednost!
+2025-11-05 18:17:55,193 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:17:57,522 ERROR [main] u.InputUtils [InputUtils.java:110] Neispravan unos plaće: No digits found.
+2025-11-05 18:17:57,522 ERROR [main] u.InputUtils [InputUtils.java:123] Neispravan unos plaće: Niste unijeli brojčanu vrijednost za plaću!
+2025-11-05 18:17:57,522 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:18:01,737 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 213
+2025-11-05 18:18:30,121 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:18:30,122 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:18:32,133 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:18:32,133 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:18:32,134 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:18:36,386 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 213
+2025-11-05 18:18:41,735 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:18:41,735 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:18:43,746 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:18:43,746 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:18:43,747 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:18:46,688 ERROR [main] u.InputUtils [InputUtils.java:110] Neispravan unos plaće: Character d is neither a decimal digit number, decimal point, nor "e" notation exponential mark.
+2025-11-05 18:18:46,689 ERROR [main] u.InputUtils [InputUtils.java:123] Neispravan unos plaće: Niste unijeli brojčanu vrijednost za plaću!
+2025-11-05 18:18:46,689 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:18:48,554 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 2134342
+2025-11-05 18:18:53,293 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:18:53,293 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:18:58,548 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 1
+2025-11-05 18:18:58,548 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:18:58,548 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:19:00,298 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 12
+2025-11-05 18:19:18,943 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:19:18,943 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:19:24,045 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:19:24,045 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:19:25,500 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:19:25,500 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:19:29,097 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 4
+2025-11-05 18:19:29,098 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:19:29,098 WARN [main] u.InputUtils [InputUtils.java:66] Uneseni broj je prevelik: Broj je preveliki!
+2025-11-05 18:19:29,098 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:19:29,098 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:19:31,363 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 0
+2025-11-05 18:19:31,363 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:19:31,363 WARN [main] u.InputUtils [InputUtils.java:69] Uneseni broj je negativan ili 0: Broj mora biti pozitivne vrijednosti!
+2025-11-05 18:19:31,363 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:19:31,363 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:19:33,512 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:19:33,512 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:02,160 INFO [main] app.Main [Main.java:23] pokrenut program
+2025-11-05 18:20:07,738 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,738 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,739 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 1
+2025-11-05 18:20:07,739 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,739 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:20:07,749 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 1430
+2025-11-05 18:20:07,752 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,752 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,752 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:20:07,752 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,752 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:20:07,752 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 1560
+2025-11-05 18:20:07,753 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,753 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,753 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 3
+2025-11-05 18:20:07,753 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,753 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:20:07,753 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 1790
+2025-11-05 18:20:07,754 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,754 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,754 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:20:07,754 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,754 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:20:07,755 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 23456
+2025-11-05 18:20:07,755 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,755 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,755 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 3
+2025-11-05 18:20:07,755 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,756 DEBUG [main] u.InputUtils [InputUtils.java:104] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-05 18:20:07,756 INFO [main] u.InputUtils [InputUtils.java:118] Korisnik je unio plaću: 12345
+2025-11-05 18:20:07,758 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,759 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 2
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,759 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 1
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode unesiBroj.
+2025-11-05 18:20:07,759 DEBUG [main] u.InputUtils [InputUtils.java:30] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-05 18:20:07,760 INFO [main] u.InputUtils [InputUtils.java:32] Korisnik je unio broj: 1
+2025-11-05 18:20:07,760 DEBUG [main] u.InputUtils [InputUtils.java:56] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:56:08,211 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-06 09:56:16,495 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: ilica
+2025-11-06 09:56:18,642 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 12
+2025-11-06 09:56:22,198 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: zagreb
+2025-11-06 09:56:26,590 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 10000
+2025-11-06 09:56:30,624 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: hrvatska
+2025-11-06 09:56:36,456 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: srednjaci
+2025-11-06 09:56:38,111 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 21
+2025-11-06 09:56:41,128 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: zagreb
+2025-11-06 09:56:43,983 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 10000
+2025-11-06 09:56:47,602 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: hrvatska
+2025-11-06 09:56:58,632 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: franje baruna trenka
+2025-11-06 09:57:02,565 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 100
+2025-11-06 09:57:04,892 ERROR [main] u.InputUtils [InputUtils.java:155] Unešeni string je prazan.
+2025-11-06 09:57:04,892 DEBUG [main] u.InputUtils [InputUtils.java:176] Ponovni pokušaj unosa
+2025-11-06 09:58:21,704 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-06 09:58:36,299 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Ilica
+2025-11-06 09:58:36,303 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 20
+2025-11-06 09:58:36,304 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Zagreb
+2025-11-06 09:58:36,304 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 10000
+2025-11-06 09:58:36,304 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Hrvatska
+2025-11-06 09:58:36,305 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Franje baruna Trenka
+2025-11-06 09:58:36,305 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 100
+2025-11-06 09:58:36,305 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Zadar
+2025-11-06 09:58:36,306 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 22000
+2025-11-06 09:58:36,306 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Hrvatska
+2025-11-06 09:58:36,306 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Srednjaci
+2025-11-06 09:58:36,306 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 30
+2025-11-06 09:58:36,306 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Zagreb
+2025-11-06 09:58:36,307 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 10000
+2025-11-06 09:58:39,169 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: Hrvatska
+2025-11-06 09:58:46,127 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: maroje
+2025-11-06 09:58:47,709 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: and
+2025-11-06 09:58:47,712 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:58:47,713 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:58:53,939 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 4
+2025-11-06 09:58:53,939 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:58:53,939 WARN [main] u.InputUtils [InputUtils.java:90] Uneseni broj je preveliki: 4 najveći dozvoljeni je 3
+2025-11-06 09:58:53,943 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:58:53,943 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:58:56,255 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 0
+2025-11-06 09:58:56,255 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:58:56,256 WARN [main] u.InputUtils [InputUtils.java:87] Uneseni broj je negativan ili 0: 0
+2025-11-06 09:58:56,256 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:58:56,256 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:58:59,157 WARN [main] u.InputUtils [InputUtils.java:33] Korisnik nije unio broj: For input string: "sada"
+2025-11-06 09:58:59,158 ERROR [main] u.InputUtils [InputUtils.java:59] Neispravan unos broja: Niste unijeli broj! 
+2025-11-06 09:58:59,158 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:58:59,158 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:59:03,595 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 2
+2025-11-06 09:59:03,596 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:59:03,596 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 09:59:07,399 WARN [main] u.InputUtils [InputUtils.java:130] Unesena plaća je negativna ili nula: Plaća mora biti pozitivna vrijednost!
+2025-11-06 09:59:07,400 DEBUG [main] u.InputUtils [InputUtils.java:131] Ponovni pokušaj unosa
+2025-11-06 09:59:07,400 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 09:59:11,955 INFO [main] u.InputUtils [InputUtils.java:121] Korisnik je unio plaću: 1
+2025-11-06 09:59:16,695 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: z2
+2025-11-06 09:59:18,556 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: z2
+2025-11-06 09:59:18,557 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:59:18,557 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:59:20,153 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 3
+2025-11-06 09:59:20,153 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:59:20,153 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 09:59:22,997 INFO [main] u.InputUtils [InputUtils.java:121] Korisnik je unio plaću: 1234
+2025-11-06 09:59:29,975 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: ime3
+2025-11-06 09:59:34,292 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: pr3
+2025-11-06 09:59:34,293 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:59:34,293 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:59:37,898 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 3
+2025-11-06 09:59:37,899 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:59:37,899 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 09:59:40,727 INFO [main] u.InputUtils [InputUtils.java:121] Korisnik je unio plaću: 123
+2025-11-06 09:59:45,764 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: d1
+2025-11-06 09:59:46,769 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: d1
+2025-11-06 09:59:46,770 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 09:59:46,770 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 09:59:50,633 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 2
+2025-11-06 09:59:50,634 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 09:59:50,634 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 09:59:54,459 INFO [main] u.InputUtils [InputUtils.java:121] Korisnik je unio plaću: 567
+2025-11-06 09:59:59,155 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: d2
+2025-11-06 10:00:00,552 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: d2
+2025-11-06 10:00:00,553 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 10:00:00,553 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 10:00:02,666 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 1
+2025-11-06 10:00:02,666 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 10:00:02,667 DEBUG [main] u.InputUtils [InputUtils.java:107] Pokušaj parsiranja korisničkog unosa plaće.
+2025-11-06 10:00:06,696 INFO [main] u.InputUtils [InputUtils.java:121] Korisnik je unio plaću: 12345678
+2025-11-06 10:00:11,045 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: od1
+2025-11-06 10:00:12,826 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: da
+2025-11-06 10:00:12,827 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:12,827 INFO [main] u.InputUtils [InputUtils.java:199] Korisnik je uspješno odabrao: DA
+2025-11-06 10:00:12,832 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 10:00:12,833 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 10:00:17,961 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 1
+2025-11-06 10:00:17,961 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 10:00:20,731 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: da
+2025-11-06 10:00:20,731 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:20,732 INFO [main] u.InputUtils [InputUtils.java:199] Korisnik je uspješno odabrao: DA
+2025-11-06 10:00:20,732 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 10:00:20,732 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
+2025-11-06 10:00:22,190 INFO [main] u.InputUtils [InputUtils.java:30] Korisnik je unio broj: 2
+2025-11-06 10:00:22,190 DEBUG [main] u.InputUtils [InputUtils.java:54] Pozivanje metode brojUnutarRaspona.
+2025-11-06 10:00:29,630 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: od2
+2025-11-06 10:00:31,178 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: ne
+2025-11-06 10:00:31,178 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:31,178 INFO [main] u.InputUtils [InputUtils.java:199] Korisnik je uspješno odabrao: NE
+2025-11-06 10:00:33,150 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: od3
+2025-11-06 10:00:37,823 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: mozda
+2025-11-06 10:00:37,823 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:42,015 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: 0
+2025-11-06 10:00:42,015 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:45,627 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: ne
+2025-11-06 10:00:45,627 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:45,627 INFO [main] u.InputUtils [InputUtils.java:199] Korisnik je uspješno odabrao: NE
+2025-11-06 10:00:49,861 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: adsa
+2025-11-06 10:00:49,861 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:55,094 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: max
+2025-11-06 10:00:55,094 INFO [main] u.InputUtils [InputUtils.java:195] Provjerava da li je unos jednak ponuđenom odabiru
+2025-11-06 10:00:55,094 INFO [main] u.InputUtils [InputUtils.java:199] Korisnik je uspješno odabrao: MAX
+2025-11-06 10:42:06,656 INFO [main] app.Main [Main.java:22] pokrenut program
+2025-11-06 10:42:11,248 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite ulicu zaposlenika:
+2025-11-06 10:42:13,879 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: 10
+2025-11-06 10:42:18,035 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: zadar
+2025-11-06 10:42:20,959 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite postanski broj zaposlenika:
+2025-11-06 10:42:22,757 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite drzavu zaposlenika:
+2025-11-06 10:42:27,332 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: ilica
+2025-11-06 10:42:30,318 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: 1000
+2025-11-06 10:42:46,746 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: zagreb
+2025-11-06 10:43:05,402 INFO [main] u.InputUtils [InputUtils.java:239] Unešeni String: 123
+2025-11-06 10:43:07,493 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite drzavu zaposlenika:
+2025-11-06 10:43:08,856 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite ulicu zaposlenika:
+2025-11-06 10:43:09,057 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite kucni broj zaposlenika:
+2025-11-06 10:43:09,248 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite grad zaposlenika:
+2025-11-06 10:43:09,447 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite postanski broj zaposlenika:
+2025-11-06 10:43:10,282 WARN [main] u.InputUtils [InputUtils.java:236] Korisnik je preskočio unos za: Unesite drzavu zaposlenika:
+2025-11-06 10:43:11,539 ERROR [main] u.InputUtils [InputUtils.java:155] Unešeni string je prazan.
+2025-11-06 10:43:11,539 DEBUG [main] u.InputUtils [InputUtils.java:176] Ponovni pokušaj unosa
+2025-11-06 10:43:15,314 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: maroje
+2025-11-06 10:43:20,406 INFO [main] u.InputUtils [InputUtils.java:158] Unešeni String je: žas
+2025-11-06 10:43:20,409 DEBUG [main] u.InputUtils [InputUtils.java:52] Pozivanje metode unesiBroj.
+2025-11-06 10:43:20,410 DEBUG [main] u.InputUtils [InputUtils.java:28] Pokušaj parsiranja korisničkog unosa u broj
