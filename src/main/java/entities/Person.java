@@ -67,8 +67,8 @@ public non-sealed abstract class Person implements Contactable{
             if (p instanceof Payable payable) {
                 if (result == null) result = p;
                 else {
-                    int compare = payable.calculateSalary().getSalary()
-                            .compareTo(((Payable) result).calculateSalary().getSalary());
+                    int compare = payable.calculateSalary().getNeto()
+                            .compareTo(((Payable) result).calculateSalary().getNeto());
                     if ("MAX".equalsIgnoreCase(type) && compare > 0) result = p;
                     if ("MIN".equalsIgnoreCase(type) && compare < 0) result = p;
                 }

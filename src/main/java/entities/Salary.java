@@ -4,20 +4,23 @@ import java.math.BigDecimal;
 
 public class Salary {
 
-    private final SalaryType type;
-
+    private final BigDecimal mio1;
+    private final BigDecimal mio2;
+    private final BigDecimal zdravstveno;
+    private final BigDecimal doprinosi;
+    private final BigDecimal poreznaOsnovica;
+    private final BigDecimal osobniOdbitak;
+    private final BigDecimal porez;
+    private final BigDecimal prirez;
+    private final BigDecimal ukupniPorez;
     private final BigDecimal neto;
     private final BigDecimal bruto1;
     private final BigDecimal bruto2;
 
+    private final SalaryType type;
     private final BigDecimal coefficient;
     private final BigDecimal baseAmount;
-
-    private final BigDecimal transportAllowance;
-    private final int numberOfChildren;
-    private final boolean disability;
-
-    private final BigDecimal prirezPercent;
+    private final Integer numberOfChildren;
     private final String currency;
 
     private Salary(SalaryBuilder builder){
@@ -27,11 +30,17 @@ public class Salary {
         this.bruto2 = builder.bruto2;
         this.coefficient = builder.coefficient;
         this.baseAmount = builder.baseAmount;
-        this.transportAllowance = builder.transportAllowance;
         this.numberOfChildren = builder.numberOfChildren;
-        this.disability = builder.disability;
-        this.prirezPercent = builder.prirezPercent;
         this.currency = builder.currency;
+        this.porez = builder.porez;
+        this.prirez = builder.prirez;
+        this.ukupniPorez = builder.ukupniPorez;
+        this.mio1 = builder.mio1;
+        this.mio2 = builder.mio2;
+        this.zdravstveno = builder.zdravstveno;
+        this.doprinosi = builder.doprinosi;
+        this.poreznaOsnovica = builder.poreznaOsnovica;
+        this.osobniOdbitak = builder.osobniOdbitak;
     }
 
     @Override
@@ -39,9 +48,42 @@ public class Salary {
         return "Neto plaća je " + neto;
     }
 
-    public SalaryType getType() {
-        return type;
+    public BigDecimal getMio1() {
+        return mio1;
     }
+
+    public BigDecimal getMio2() {
+        return mio2;
+    }
+
+    public BigDecimal getZdravstveno() {
+        return zdravstveno;
+    }
+
+    public BigDecimal getDoprinosi() {
+        return doprinosi;
+    }
+
+    public BigDecimal getPoreznaOsnovica() {
+        return poreznaOsnovica;
+    }
+
+    public BigDecimal getOsobniOdbitak() {
+        return osobniOdbitak;
+    }
+
+    public BigDecimal getPorez() {
+        return porez;
+    }
+
+    public BigDecimal getPrirez() {
+        return prirez;
+    }
+
+    public BigDecimal getUkupniPorez() {
+        return ukupniPorez;
+    }
+
 
     public BigDecimal getNeto() {
         return neto;
@@ -55,6 +97,10 @@ public class Salary {
         return bruto2;
     }
 
+    public SalaryType getType() {
+        return type;
+    }
+
     public BigDecimal getCoefficient() {
         return coefficient;
     }
@@ -63,20 +109,8 @@ public class Salary {
         return baseAmount;
     }
 
-    public BigDecimal getTransportAllowance() {
-        return transportAllowance;
-    }
-
-    public int getNumberOfChildren() {
+    public Integer getNumberOfChildren() {
         return numberOfChildren;
-    }
-
-    public boolean isDisability() {
-        return disability;
-    }
-
-    public BigDecimal getPrirezPercent() {
-        return prirezPercent;
     }
 
     public String getCurrency() {
@@ -84,21 +118,27 @@ public class Salary {
     }
 
     public static class SalaryBuilder{
-        private SalaryType type;
+        private BigDecimal mio1;
+        private BigDecimal mio2;
+        private BigDecimal zdravstveno;
+        private BigDecimal doprinosi;
+        private BigDecimal poreznaOsnovica;
+        private BigDecimal osobniOdbitak;
+        private BigDecimal porez;
+        private BigDecimal prirez;
+        private BigDecimal ukupniPorez;
         private BigDecimal neto;
         private BigDecimal bruto1;
         private BigDecimal bruto2;
+
+        private final SalaryType type;
         private BigDecimal coefficient;
         private BigDecimal baseAmount;
-        private BigDecimal transportAllowance;
-        private int numberOfChildren;
-        private boolean disability;
-        private BigDecimal prirezPercent;
+        private Integer numberOfChildren;
         private String currency;
 
-        public SalaryBuilder setType(SalaryType type) {
+        public SalaryBuilder(SalaryType type) {
             this.type = type;
-            return this;
         }
         public SalaryBuilder setNeto(BigDecimal neto) {
             this.neto = neto;
@@ -120,28 +160,60 @@ public class Salary {
             this.baseAmount = baseAmount;
             return this;
         }
-        public SalaryBuilder setTransportAllowance(BigDecimal transportAllowance) {
-            this.transportAllowance = transportAllowance;
-            return this;
-        }
-        public SalaryBuilder setNumberOfChildren(int numberOfChildren) {
+
+        public SalaryBuilder setNumberOfChildren(Integer numberOfChildren) {
             this.numberOfChildren = numberOfChildren;
             return this;
         }
-        public SalaryBuilder setDisability(boolean disability) {
-            this.disability = disability;
-            return this;
-        }
-        public SalaryBuilder setPrirezPercent(BigDecimal prirezPercent) {
-            this.prirezPercent = prirezPercent;
-            return this;
-        }
+
         public SalaryBuilder setCurrency(String currency) {
             this.currency = currency;
             return this;
         }
+        public SalaryBuilder setMio1(BigDecimal mio1) {
+            this.mio1 = mio1;
+            return this;
+        }
+        public SalaryBuilder setMio2(BigDecimal mio2) {
+            this.mio2 = mio2;
+            return this;
+        }
+        public SalaryBuilder setZdravstveno(BigDecimal zdravstveno) {
+            this.zdravstveno = zdravstveno;
+            return this;
+        }
+        public SalaryBuilder setDoprinosi(BigDecimal doprinosi) {
+            this.doprinosi = doprinosi;
+            return this;
+        }
+        public SalaryBuilder setPorez(BigDecimal porez) {
+            this.porez = porez;
+            return this;
+        }
+        public SalaryBuilder setPrirez(BigDecimal prirez) {
+            this.prirez = prirez;
+            return this;
+        }
+        public SalaryBuilder setUkupniPorez(BigDecimal ukupniPorez) {
+            this.ukupniPorez = ukupniPorez;
+            return this;
+        }
+        public SalaryBuilder setOsobniOdbitak(BigDecimal osobniOdbitak) {
+            this.osobniOdbitak = osobniOdbitak;
+            return this;
+        }
+        public SalaryBuilder setPoreznaOsnovica(BigDecimal poreznaOsnovica) {
+            this.poreznaOsnovica = poreznaOsnovica;
+            return this;
+        }
+
         public Salary build(){
+            Salary salary = new Salary(this);
+            return SalaryCalculationService.calculateSalary(salary);
+        }
+        public Salary buildWithoutCalculation(){
             return new Salary(this);
         }
+
     }
 }

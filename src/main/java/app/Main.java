@@ -66,7 +66,7 @@ public class Main {
                        "najmanjom ili najvecom placom min/max",sc,odabirMinMax);
        Person minMaxSalary = Person.findSalary(persons,unos);
        if (minMaxSalary instanceof Payable p){
-           System.out.println("Zaposlenik sa " + unos + " placom je: " + minMaxSalary.getFirstName() + " " + minMaxSalary.getLastName() + " a plaća iznosi:" + p.calculateSalary().getSalary());
+           System.out.println("Zaposlenik sa " + unos + " placom je: " + minMaxSalary.getFirstName() + " " + minMaxSalary.getLastName() + " a plaća iznosi:" + p.calculateSalary().getNeto());
 
        }else{
            System.out.println("nema osoba sa plaćom");
@@ -131,7 +131,7 @@ public class Main {
             address = null;
         }
         salary = unesiPlacuSigurno("Unesite plaću zaposlenika:", sc);
-        return new Employee(ime,prezime, address,new Salary(salary));
+        return new Employee(ime,prezime, address,new Salary.SalaryBuilder(SalaryType.BRUTO).setBruto1(new BigDecimal(2000)).build());
     }
 
     private static CEO unesiDirektora (Scanner sc, Address[] addresses) {
@@ -152,7 +152,7 @@ public class Main {
             address = null;
         }
         salary = unesiPlacuSigurno("Unesite plaću direktora:", sc);
-        return new CEO(ime,prezime, address,new Salary(salary));
+        return new CEO(ime,prezime, address,new Salary.SalaryBuilder(SalaryType.BRUTO).setBruto1(new BigDecimal(2500)).build());
     }
 
 
